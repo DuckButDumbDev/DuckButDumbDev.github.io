@@ -1,0 +1,74 @@
+RetroDuck for iPad, iPhone, Chromebooks and any browser
+======================================================
+
+This folder is the whole game as a web app. Put it on any website and open that link on an iPad
+(or a phone, Chromebook or PC). Nothing gets installed from an app store.
+
+You need to host it on a website: browsers won't run it from a file you double-click.
+Each option below is free and gives you an https:// link.
+
+
+OPTION 1: Netlify Drop (easiest, no account needed to try it)
+-------------------------------------------------------------
+1. On a PC, go to  https://app.netlify.com/drop
+2. Drag this whole folder (the one with index.html in it) onto the page.
+3. Wait for the upload (about 80 MB). You get a link like https://something-random.netlify.app
+4. Sign up (free) if you want the link to stay up and to give it a nicer name.
+
+
+OPTION 2: GitHub Pages
+----------------------
+1. Make a new public repository on github.com.
+2. Upload everything in this folder: index.html, main.js, the content.zip.* pieces and content.parts, the
+   _framework folder, the icons and the .nojekyll file. The .nojekyll file matters, because without it GitHub
+   hides the _framework folder. Every file is under 25 MB, so the website's Add file > Upload files works
+   (it takes up to 100 files at a time).
+3. Settings > Pages > "Deploy from a branch" > main / (root) > Save.
+4. After a minute it's at https://<your-name>.github.io/<repository>/
+
+
+OPTION 3: itch.io
+-----------------
+1. Make a new project and set "Kind of project" to HTML.
+2. Zip the CONTENTS of this folder (select everything inside it, not the folder itself) and upload that zip.
+3. Tick "This file will be played in the browser". Set the size to 1280 x 800 and turn on the fullscreen button
+   and "Mobile friendly" (landscape).
+Note: on itch.io the game runs inside the itch page, so "Add to Home Screen" saves the itch page rather
+than a full-screen app. Options 1 and 2 give the nicer iPad app.
+
+
+
+PUTTING IT ON THE iPad HOME SCREEN (makes it act like an app)
+-------------------------------------------------------------
+1. Open your link in Safari on the iPad.
+2. Tap the Share button (square with an arrow) > "Add to Home Screen" > Add.
+3. Open RetroDuck from the new icon. It runs full screen without Safari's address bar.
+
+Android phones: open the link in Chrome > menu > "Add to Home screen" (or use the Android .apk instead).
+
+
+PLAYING ON A TOUCH SCREEN
+-------------------------
+* Left thumbstick: walk.   Right button: jump.   Drag anywhere else: look around.
+* Pinch: zoom.   Tap: use your gear / click things.   Menu button (bottom left): the 2013 menu.
+* Tapping the chat bar brings up the keyboard. A Bluetooth keyboard and mouse work too.
+* No sound? Tap the screen once (browsers keep sound off until you touch the page), and check that the
+  iPad's silent/mute switch is off.
+* The first load downloads about 60 MB; after that the browser usually keeps it cached.
+
+
+PLAYING WITH PEOPLE ON PCs
+--------------------------
+Browsers can't connect straight to a RetroDuck server (no direct connections from web pages), so the
+Servers tab is hidden in the web version. Use the Online tab (Photon) instead:
+1. Everyone types in the same Photon App ID (see "Online with Photon" in README.md).
+2. Someone hosts a room (from the PC or the iPad), and everyone else taps Join.
+PC, Mac, Android and iPad players all see the same rooms.
+
+Your settings, look and friends list are saved in the browser. Clearing Safari's website data resets them.
+
+
+NEED A NEWER VERSION?
+---------------------
+Replace the files on your website with the new version's folder. Players may need to reload the page
+(or close and reopen the home-screen app) to get it.
